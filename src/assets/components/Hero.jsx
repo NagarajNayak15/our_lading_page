@@ -1,4 +1,4 @@
-import heroBg from "../img/hero.png";
+import heroBg from "../Img/hero.png";
 export default function Hero() {
   return (
     <section id="Home" className="relative bg-white overflow-hidden border-b border-gray-100">
