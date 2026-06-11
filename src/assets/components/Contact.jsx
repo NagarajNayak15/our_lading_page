@@ -3,7 +3,7 @@ export default function Contact() {
     <section id="contact-section" className="bg-white border-b border-gray-100">
 
       {/* Top: Form + Info */}
-      <div className="max-w-7xl mx-auto px-6 lg:px-10 py-24 grid grid-cols-1 lg:grid-cols-2 gap-16">
+      <div id="Contact" className="max-w-7xl mx-auto px-6 lg:px-10 py-24 grid grid-cols-1 lg:grid-cols-2 gap-16">
 
         {/* Left — Form */}
         <div>
@@ -86,7 +86,7 @@ export default function Contact() {
                   </svg>
                 ),
                 label: "Email",
-                line1: "hello@nexoraagency.com",
+                line1: "rajnayak0908@gmail.com",
                 line2: "We reply within 24 hours",
               },
               {
@@ -96,20 +96,20 @@ export default function Contact() {
                   </svg>
                 ),
                 label: "Phone",
-                line1: "+1 (555) 123-4567",
-                line2: "Mon – Fri, 9:00 AM – 6:00 PM EST",
+                line1: "+91 7338436427",
+                line2: "Mon – Fri, 9:00 AM – 6:00 PM IST",
               },
-              {
-                icon: (
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                ),
-                label: "Office",
-                line1: "120 Design Street",
-                line2: "New York, NY 10014, USA",
-              },
+              // {
+              //   icon: (
+              //     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+              //       <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              //       <circle cx="12" cy="10" r="3" />
+              //     </svg>
+              //   ),
+              //   label: "Office",
+              //   line1: "120 Design Street",
+              //   line2: "New York, NY 10014, USA",
+              // },
               {
                 icon: (
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">

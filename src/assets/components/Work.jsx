@@ -33,7 +33,7 @@ const projects = [
 
 function ProjectCard({ project }) {
   return (
-    <div className="group cursor-pointer">
+    <div id="Work" className="group cursor-pointer">
       <div className={`relative ${project.bg} rounded-2xl overflow-hidden h-60 mb-3`}>
         {/* decorative shapes */}
         <div className={`absolute top-5 right-5 w-14 h-14 ${project.shape1} rounded-lg rotate-12 opacity-70`} />

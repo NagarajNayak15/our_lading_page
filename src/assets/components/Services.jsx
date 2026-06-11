@@ -28,8 +28,8 @@ const services = [
 
 export default function Services() {
   return (
-    <section className="py-24 bg-white border-b border-gray-100">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
+    <section id="Services" className="py-24 bg-white border-b border-gray-100">
+      <div id="About" className="max-w-7xl mx-auto px-6 lg:px-10">
         {/* Header row */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 mb-16">
           <div>

@@ -1,7 +1,7 @@
 import heroBg from "../img/hero.png";
 export default function Hero() {
   return (
-    <section className="relative bg-white overflow-hidden border-b border-gray-100">
+    <section id="Home" className="relative bg-white overflow-hidden border-b border-gray-100">
       <div
   className="w-full mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-2 min-h-[92vh] h-full items-center"
   style={{
@@ -14,7 +14,7 @@ export default function Hero() {
         {/* Left content */}
         <div className="py-20 lg:py-0 z-10">
           <p className="text-[11px] font-semibold tracking-[0.22em] uppercase text-gray-400 mb-6">
-            We Are Nexora
+            We Are Codelance
           </p>
           <h1 className="text-5xl xl:text-6xl font-black text-gray-900 leading-[1.04] tracking-tight mb-6">
             We Build Brands.<br />

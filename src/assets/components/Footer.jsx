@@ -33,12 +33,34 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-5 gap-10 mb-14">
           {/* Brand */}
           <div className="col-span-2 md:col-span-1">
-            <a href="#" className="flex items-center gap-2 font-bold text-sm tracking-[0.15em] uppercase text-gray-900 no-underline mb-4">
-              <svg width="18" height="18" viewBox="0 0 22 22" fill="none">
-                <path d="M2 20V2L12 14V2H20V20L10 8V20H2Z" fill="#111" />
-              </svg>
-              Nexora
-            </a>
+                          <a
+                  href="#"
+                  className="flex items-center gap-3 font-semibold text-[15px] tracking-[0.15em] uppercase text-gray-900 no-underline mb-4"
+                >
+                  {/* Logo */}
+                  <svg
+                    width="28"
+                    height="28"
+                    viewBox="0 0 40 40"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    {/* C Shape */}
+                    <path
+                      d="M7 20C7 11.5 12.5 6 21 6H29L23 12H21C16 12 13 15 13 20C13 25 16 28 21 28H23L29 34H21C12.5 34 7 28.5 7 20Z"
+                      fill="#111111"
+                    />
+
+                    {/* Slash */}
+                    <path
+                      d="M18 34L27 6H33L24 34H18Z"
+                      fill="#111111"
+                    />
+                  </svg>
+
+                  {/* Brand Name */}
+                  <span>Codelance</span>
+                </a>
             <p className="text-[12px] text-gray-400 leading-relaxed">
               A creative digital agency focused on building brands and driving growth.
             </p>
@@ -48,8 +70,13 @@ export default function Footer() {
           <div>
             <p className="text-[11px] font-semibold text-gray-900 tracking-[0.15em] uppercase mb-5">Quick Links</p>
             <ul className="space-y-3 list-none p-0 m-0">
-              {["Home","About","Services","Work","Blog","Contact"].map(l => (
-                <li key={l}><a href="#" className="text-[12px] text-gray-500 hover:text-gray-900 no-underline transition-colors">{l}</a></li>
+              {["Home","About","Services","Work","Contact"].map(l => (
+               <li key={l}>
+                <a href={`#${l}`} className="text-[12px] text-gray-500 hover:text-gray-900 no-underline transition-colors">
+                  {l}
+                </a>
+              </li>
+
               ))}
             </ul>
           </div>
@@ -68,7 +95,7 @@ export default function Footer() {
           <div>
             <p className="text-[11px] font-semibold text-gray-900 tracking-[0.15em] uppercase mb-5">Contact</p>
             <ul className="space-y-3 list-none p-0 m-0">
-              {["hello@nexora.agency","+1 (555) 123-4567","123 Design Street","New York, NY 10001"].map(l => (
+              {["rajnayak0908@gmail.com","+91 7338436427"].map(l => (
                 <li key={l} className="text-[12px] text-gray-500">{l}</li>
               ))}
             </ul>
@@ -91,7 +118,7 @@ export default function Footer() {
 
         {/* Bottom */}
         <div className="border-t border-gray-100 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-[11px] text-gray-400">© 2024 Nexora. All rights reserved.</p>
+          <p className="text-[11px] text-gray-400">© 2024 Codelance. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <a href="#" className="text-[11px] text-gray-400 hover:text-gray-900 no-underline transition-colors">Privacy Policy</a>
             <a href="#" className="text-[11px] text-gray-400 hover:text-gray-900 no-underline transition-colors">Terms of Service</a>

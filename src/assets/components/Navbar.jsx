@@ -1,26 +1,67 @@
 import { useState } from "react";
+// import { useNavigate } from "react-router-dom";
 
-const navLinks = ["Home", "About", "Services", "Work", "Blog", "Contact"];
+const navLinks = ["Home", "About", "Services", "Work", "Contact"];
 
 export default function Navbar() {
   const [active, setActive] = useState("Home");
   const [menuOpen, setMenuOpen] = useState(false);
+  // const navigate = useNavigate();
+    const scrollToSection = (id) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ 
+        behavior: 'smooth', 
+        block: 'start' 
+      });
+    }
+  };
 
   return (
     <nav className="sticky top-0 z-50 bg-white border-b border-gray-100">
       <div className="w-full mx-auto px-6 lg:px-10 flex items-center justify-between h-16">
-        <a href="#" className="flex items-center gap-2 font-bold text-sm tracking-[0.15em] uppercase text-gray-900 no-underline">
-          <svg width="20" height="20" viewBox="0 0 22 22" fill="none">
-            <path d="M2 20V2L12 14V2H20V20L10 8V20H2Z" fill="#111" />
-          </svg>
-          Nexora
-        </a>
+          <a
+            href="#"
+            className="flex items-center gap-3 font-semibold text-[15px] tracking-[0.12em] uppercase text-black no-underline"
+          >
+            {/* Logo */}
+            <div className="relative w-9 h-9 flex items-center justify-center">
+              
+              <svg
+                width="34"
+                height="34"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                {/* Left Shape */}
+                <path
+                  d="M7 20C7 11.5 12.5 6 21 6H28L22 12H21C16 12 13 15 13 20C13 25 16 28 21 28H22L28 34H21C12.5 34 7 28.5 7 20Z"
+                  fill="#111111"
+                />
+
+                {/* Slash */}
+                <path
+                  d="M18 34L27 6H33L24 34H18Z"
+                  fill="#111111"
+                />
+              </svg>
+            </div>
+
+            {/* Brand Name */}
+            <span className="tracking-[0.18em]">
+              Codelance
+            </span>
+          </a>
 
         <ul className="hidden md:flex items-center gap-1 list-none m-0 p-0">
           {navLinks.map((link) => (
             <li key={link} className="relative">
               <button
-                onClick={() => setActive(link)}
+                onClick={() => {
+                  setActive(link)
+                  scrollToSection(link)
+                }}
                 className={`relative px-3 py-1.5 text-sm bg-transparent border-0 cursor-pointer transition-colors duration-150 font-normal
                   ${active === link ? "text-gray-900 font-medium" : "text-gray-500 hover:text-gray-900"}`}
               >
