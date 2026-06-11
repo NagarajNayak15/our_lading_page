@@ -1,12 +1,20 @@
-import React from 'react'
-import Navbar from './assets/components/Navbar'
+import Navbar from "./assets/components/Navbar.jsx";
+import Hero from "./assets/components/Hero.jsx";
+import Brands from "./assets/components/Brands.jsx";
+import Services from "./assets/components/Services.jsx";
+import Work from "./assets/components/Work.jsx";
+import CTA from "./assets/components/CTA.jsx";
+import Footer from "./assets/components/Footer.jsx";
 
-const App = () => {
+export default function App() {
   return (
-    <>
-      <Navbar/>
-    </>
-  )
+    <div className="min-h-screen bg-white font-sans antialiased">
+      <Navbar />
+      <Hero />
+      <Services />
+      <Work />
+      <CTA />
+      <Footer />
+    </div>
+  );
 }
-
-export default App
