@@ -67,7 +67,7 @@ export default function Work() {
             </h2>
           </div>
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
-            <p className="text-[14px] text-gray-500 leading-relaxed max-w-[280px]">
+            <p className="text-[14px] text-gray-500 leading-relaxed max-w-70">
               We partner with forward-thinking brands to create digital experiences that make an impact.
             </p>
             <button className="self-start md:self-auto px-5 py-2.5 text-[13px] font-medium border border-gray-900 rounded-md bg-transparent text-gray-900 hover:bg-gray-900 hover:text-white transition-all duration-150 cursor-pointer whitespace-nowrap">

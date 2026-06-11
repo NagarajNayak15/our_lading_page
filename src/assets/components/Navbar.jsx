@@ -8,7 +8,7 @@ export default function Navbar() {
 
   return (
     <nav className="sticky top-0 z-50 bg-white border-b border-gray-100">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-16">
+      <div className="w-full mx-auto px-6 lg:px-10 flex items-center justify-between h-16">
         <a href="#" className="flex items-center gap-2 font-bold text-sm tracking-[0.15em] uppercase text-gray-900 no-underline">
           <svg width="20" height="20" viewBox="0 0 22 22" fill="none">
             <path d="M2 20V2L12 14V2H20V20L10 8V20H2Z" fill="#111" />
@@ -26,7 +26,7 @@ export default function Navbar() {
               >
                 {link}
                 {active === link && (
-                  <span className="absolute bottom-[-18px] left-0 right-0 h-[2px] bg-gray-900" />
+                  <span className="absolute -bottom-4.5 left-0 right-0 h-0.5 bg-gray-900" />
                 )}
               </button>
             </li>

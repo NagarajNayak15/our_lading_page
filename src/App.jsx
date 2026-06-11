@@ -5,6 +5,7 @@ import Services from "./assets/components/Services.jsx";
 import Work from "./assets/components/Work.jsx";
 import CTA from "./assets/components/CTA.jsx";
 import Footer from "./assets/components/Footer.jsx";
+import Contact from "./assets/components/Contact.jsx";
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
       <Services />
       <Work />
       <CTA />
+      <Contact/>
       <Footer />
     </div>
   );
