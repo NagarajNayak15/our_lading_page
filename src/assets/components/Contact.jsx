@@ -137,38 +137,7 @@ export default function Contact() {
         </div>
       </div>
 
-      {/* Bottom: Map + CTA */}
-      <div className="max-w-7xl mx-auto px-6 border-t border-gray-100 grid grid-cols-1 lg:grid-cols-2">
-        {/* Map embed */}
-        <div className="h-72 lg:h-80 w-full overflow-hidden grayscale">
-          <iframe
-            title="Nexora Office Location"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.617!2d-74.006!3d40.7128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjEiTiA3NMKwMDAnMjEuNiJX!5e0!3m2!1sen!2sus!4v1234567890"
-            width="100%"
-            height="100%"
-            style={{ border: 0 }}
-            allowFullScreen=""
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
-        </div>
-
-        {/* Visit CTA */}
-        <div className="border-l border-gray-100 px-10 py-12 flex flex-col justify-center">
-          <p className="text-[11px] font-semibold tracking-[0.22em] uppercase text-gray-400 mb-4">
-            Visit Our Office
-          </p>
-          <h3 className="text-3xl font-black text-gray-900 leading-[1.1] tracking-tight mb-3">
-            Let's meet in person
-          </h3>
-          <p className="text-[14px] text-gray-500 leading-relaxed max-w-xs mb-8">
-            We welcome every meeting, opportunity, and chance to build something meaningful together.
-          </p>
-          <button className="self-start flex items-center gap-2.5 px-5 py-2.5 bg-transparent text-gray-900 text-sm font-medium border border-gray-900 rounded-md hover:bg-gray-900 hover:text-white transition-all duration-150 cursor-pointer">
-            Get Directions <span>→</span>
-          </button>
-        </div>
-      </div>
+      
 
     </section>
   );
