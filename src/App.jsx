@@ -1,14 +1,10 @@
 import { Route, Routes } from 'react-router-dom'
+import { lazy, Suspense } from 'react';
+import Skeleton from './assets/components/Skeleton.jsx';
 import Navbar from "./assets/components/Navbar.jsx";
-import Hero from "./assets/components/Hero.jsx";
-import Brands from "./assets/components/Brands.jsx";
-import Services from "./assets/components/Services.jsx";
-import Work from "./assets/components/Work.jsx";
-import CTA from "./assets/components/CTA.jsx";
-import Footer from "./assets/components/Footer.jsx";
-import Contact from "./assets/components/Contact.jsx";
-import About from './assets/Pages/About.jsx';
+const Footer = lazy(() => import("./assets/components/Footer.jsx"));
 import Home from './assets/Pages/Home.jsx';
+const About = lazy(() => import("./assets/Pages/About.jsx"));
 
 export default function App() {
   return (
@@ -31,12 +27,15 @@ export default function App() {
 
 
       <Navbar />
-      <Routes>
-
-        <Route path="/" element={<Home />} ></Route>
-        <Route path="/about" element={<About />} ></Route>
-      </Routes>
-      <Footer /> 
+        <Suspense fallback={<Skeleton height="100vh" />}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+        </Routes>
+      </Suspense>
+      <Suspense fallback={<Skeleton height="250px" />}>
+        <Footer />
+      </Suspense> 
 
     </div>
   );
